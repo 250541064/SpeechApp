@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- windows10.0.19041.0: Windows'un modern (OneCore) konuşma API'lerine erişim sağlar (Türkçe ses dahil) -->
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>SpeechApp</RootNamespace>
+    <AssemblyName>SpeechApp</AssemblyName>
+    <!-- Vosk yerel kütüphanesi 64 bit'tir -->
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Çevrimdışı konuşma tanıma (Türkçe model destekli) -->
+    <PackageReference Include="Vosk" Version="0.3.38" />
+    <!-- Mikrofon kaydı ve ses çalma -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+</Project>
